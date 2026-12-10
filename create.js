@@ -45,7 +45,7 @@
     // Initialize date to current Nepali month/year
     const currentNepaliDate = new NepaliDate();
     // Restricted to 2083
-    calYear.innerHTML = `<option value="2083" selected style="background: var(--bg-charcoal);">2083</option>`;
+            calYear.innerHTML = `<option value="2083" selected style="background: var(--white-paper);">2083</option>`;
 
     // Helper functions for state
     let monthImages = {};
@@ -151,7 +151,7 @@
         if (!styleBtns) return;
         const styles = [['classic','Classic'],['minimal','Minimal'],['dark','Dark'],['bold','Bold']];
         styleBtns.innerHTML = styles.map(([val, label]) =>
-            `<button data-style="${val}" style="padding:0.3rem 0.8rem;font-size:0.72rem;border-radius:20px;cursor:pointer;background:${val===currentStyle?'var(--accent-amber)':'transparent'};color:${val===currentStyle?'#000':'var(--text-muted)'};border:1px solid ${val===currentStyle?'var(--accent-amber)':'var(--border-subtle)'};font-family:var(--font-body);transition:all 0.2s;">${label}</button>`
+            `<button data-style="${val}" style="padding:0.3rem 0.8rem;font-size:0.72rem;border-radius:20px;cursor:pointer;background:${val===currentStyle?'var(--navy-deep)':'transparent'};color:${val===currentStyle?'var(--white-paper)':'var(--navy-mid)'};border:1px solid ${val===currentStyle?'var(--navy-deep)':'rgba(52,82,110,0.15)'};font-family:var(--font-body);transition:all 0.2s;">${label}</button>`
         ).join('');
         styleBtns.querySelectorAll('button').forEach(btn => {
             btn.addEventListener('click', () => {

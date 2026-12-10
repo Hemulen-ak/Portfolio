@@ -1,170 +1,125 @@
-// Initialize GSAP and ScrollTrigger
-gsap.registerPlugin(ScrollTrigger);
-
 document.addEventListener('DOMContentLoaded', () => {
+  // Sticky navigation hide/reveal on scroll
+  const nav = document.getElementById('navbar');
+  if (nav) {
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+      const current = window.scrollY;
+      nav.classList.toggle('scrolled', current > 24);
+      if (current > lastScroll && current > 220) {
+        nav.style.transform = 'translateY(-100%)';
+      } else {
+        nav.style.transform = 'translateY(0)';
+      }
+      lastScroll = current;
+    }, { passive: true });
+  }
 
-    // 2. Typewriter Effect
-    const typewriterElement = document.getElementById('typewriter');
-    if (typewriterElement) {
-        const roles = ["Graphic Designer", "Web Developer", "Digital Marketer", "Educator", "Customer Support Specialist"];
-        let roleIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-        let typeSpeed = 100;
+  // Mobile menu toggle
+  const menuBtn = document.querySelector('.mobile-menu-btn');
+  const navLinks = document.querySelector('.nav-links');
+  if (menuBtn && navLinks) {
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
 
-        function type() {
-            const currentRole = roles[roleIndex];
-            if (isDeleting) {
-                typewriterElement.textContent = currentRole.substring(0, charIndex - 1);
-                charIndex--;
-                typeSpeed = 50;
-            } else {
-                typewriterElement.textContent = currentRole.substring(0, charIndex + 1);
-                charIndex++;
-                typeSpeed = 150;
-            }
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
 
-            if (!isDeleting && charIndex === currentRole.length) {
-                isDeleting = true;
-                typeSpeed = 2000; // Pause at end
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                roleIndex = (roleIndex + 1) % roles.length;
-                typeSpeed = 500;
-            }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
 
-            setTimeout(type, typeSpeed);
+  // Scroll reveal observer
+  const revealItems = document.querySelectorAll('.reveal');
+  if (revealItems.length > 0 && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
         }
-        type();
-    }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
 
-    // 3. Scroll Reveal Animations
-    const revealElements = document.querySelectorAll('.skill-category, .project-card, .timeline-content-v2, .about-content, .stat-item');
-    revealElements.forEach(el => {
-        gsap.from(el, {
-            opacity: 0,
-            y: 30,
-            duration: 1,
-            ease: "power3.out",
-            scrollTrigger: {
-                trigger: el,
-                start: "top 85%",
-                toggleActions: "play none none reverse"
-            }
+    revealItems.forEach(el => observer.observe(el));
+  } else {
+    revealItems.forEach(el => el.classList.add('visible'));
+  }
+
+  // Portfolio category filter
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card[data-category]');
+  if (filterBtns.length > 0 && projectCards.length > 0) {
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        projectCards.forEach(card => {
+          const cats = (card.getAttribute('data-category') || '').split(' ');
+          if (filter === 'all' || cats.includes(filter)) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
         });
+      });
     });
+  }
 
-    // 4. Parallax Hero Background
-    if (document.querySelector('.hero')) {
-        gsap.to('.mandala-bg', {
-            y: (index, target) => index === 0 ? 100 : -100,
-            ease: "none",
-            scrollTrigger: {
-                trigger: ".hero",
-                start: "top top",
-                end: "bottom top",
-                scrub: true
-            }
-        });
-    }
+  // Contact form submission (Formspree)
+  const form = document.getElementById('contact-form');
+  const statusBox = document.getElementById('form-status');
+  if (form) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const originalText = submitBtn.textContent;
+      submitBtn.textContent = 'Sending...';
+      submitBtn.disabled = true;
 
-    // 5. Animated Stats (About Page)
-    const stats = document.querySelectorAll('.stat-item h2');
-    stats.forEach(stat => {
-        const target = +stat.getAttribute('data-target');
-        ScrollTrigger.create({
-            trigger: stat,
-            start: "top 90%",
-            onEnter: () => {
-                let count = 0;
-                const updateCount = () => {
-                    const speed = target / 50;
-                    if (count < target) {
-                        count += speed;
-                        stat.innerText = Math.ceil(count) + "+";
-                        setTimeout(updateCount, 30);
-                    } else {
-                        stat.innerText = target + "+";
-                    }
-                };
-                updateCount();
-            }
+      if (statusBox) {
+        statusBox.className = 'form-status';
+        statusBox.textContent = '';
+      }
+
+      try {
+        const data = new FormData(form);
+        const res = await fetch(form.action, {
+          method: form.method,
+          body: data,
+          headers: { 'Accept': 'application/json' }
         });
+
+        if (res.ok) {
+          form.reset();
+          if (statusBox) {
+            statusBox.className = 'form-status success';
+            statusBox.textContent = 'Message sent. Thank you for reaching out — I will respond shortly.';
+          }
+        } else {
+          throw new Error('Submission failed');
+        }
+      } catch {
+        if (statusBox) {
+          statusBox.className = 'form-status error';
+          statusBox.textContent = 'Unable to send right now. Please email info.arunkarki@gmail.com directly.';
+        }
+      } finally {
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+      }
     });
-
-    // 6. Experience Timeline Progress Line
-    if (document.querySelector('.timeline-progress')) {
-        gsap.to('.timeline-progress', {
-            height: "100%",
-            ease: "none",
-            scrollTrigger: {
-                trigger: ".timeline-v2",
-                start: "top center",
-                end: "bottom center",
-                scrub: true
-            }
-        });
-    }
-
-    // 7. Navbar Entry Animation (Disabled for visibility troubleshooting)
-    /*
-    const navIcons = document.querySelectorAll('.nav-links a, .nav-brand, .btn-nav-icon');
-    gsap.from(navIcons, {
-        opacity: 0,
-        x: -20,
-        stagger: 0.1,
-        duration: 0.8,
-        ease: "power4.out",
-        delay: 0.5
-    });
-    */
-
-    // 8. Contact Form Submission
-    const form = document.getElementById('contact-form');
-    if (form) {
-        form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const btn = form.querySelector('button');
-            const originalContent = btn.innerHTML;
-            btn.innerHTML = 'Sending...';
-            btn.disabled = true;
-
-            try {
-                const formData = new FormData(form);
-                const response = await fetch(form.action, {
-                    method: form.method,
-                    body: formData,
-                    headers: {
-                        'Accept': 'application/json'
-                    }
-                });
-
-                if (response.ok) {
-                    btn.innerHTML = 'Message Sent! <i class="fas fa-check"></i>';
-                    btn.style.background = '#28a745';
-                    btn.style.color = '#fff';
-                    setTimeout(() => {
-                        form.reset();
-                        btn.innerHTML = originalContent;
-                        btn.disabled = false;
-                        btn.style.background = '';
-                        btn.style.color = '';
-                    }, 3000);
-                } else {
-                    throw new Error('Form submission failed');
-                }
-            } catch (error) {
-                console.error('Error submitting form:', error);
-                btn.innerHTML = 'Error Sending <i class="fas fa-times"></i>';
-                btn.style.background = '#dc3545';
-                btn.style.color = '#fff';
-                setTimeout(() => {
-                    btn.innerHTML = originalContent;
-                    btn.disabled = false;
-                    btn.style.background = '';
-                    btn.style.color = '';
-                }, 3000);
-            }
-        });
-    }
+  }
 });

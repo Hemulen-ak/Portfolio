@@ -2,244 +2,476 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arun Karki </title>
-    <meta name="description"
-        content="Arun Karki - Graphic Designer, Web Developer, Digital Marketer, and Educator based in Kirtipur, Kathmandu.">
-    <meta property="og:title" content="Arun Karki">
-    <meta property="og:description" content="Graphic Designer, Web Developer, Digital Marketer & Educator based in Kirtipur, Kathmandu.">
-    <meta property="og:image" content="https://arunkarki1023.com.np/profile%201.jpg">
-    <meta property="og:url" content="https://arunkarki1023.com.np">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Arun Karki">
-    <meta name="twitter:description" content="Graphic Designer, Web Developer, Digital Marketer & Educator based in Kirtipur, Kathmandu.">
-    <meta name="twitter:image" content="https://arunkarki1023.com.np/profile%201.jpg">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <link rel="icon" type="image/jpeg" href="profile 1.jpg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arun Karki — Web Developer, Vibe Coder &amp; Graphic Designer</title>
+  <meta name="description"
+    content="Arun Karki — Full-Cycle Web Developer, Vibe Coder, Graphic Designer, and Digital Marketer based in Kirtipur, Kathmandu, Nepal." />
+  <meta property="og:title" content="Arun Karki — Portfolio" />
+  <meta property="og:description"
+    content="Full-Cycle Web Developer, Vibe Coder, Graphic Designer &amp; Digital Marketer based in Kirtipur, Kathmandu." />
+  <meta property="og:image" content="https://arunkarki1023.com.np/profile%201.jpg" />
+  <meta property="og:url" content="https://arunkarki1023.com.np" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/jpeg" href="profile%201.jpg" />
 </head>
 
 <body>
 
-    <nav id="navbar">
-        <a href="index.html" class="nav-brand">AK</a>
-        <div class="nav-links">
-            <a href="about.html" data-tooltip="About"><i class="fa-solid fa-user-astronaut"></i></a>
-            <a href="skills.html" data-tooltip="Skills"><i class="fa-solid fa-bolt"></i></a>
-            <a href="experience.html" data-tooltip="Experience"><i class="fa-solid fa-briefcase"></i></a>
-            <a href="portfolio.html" data-tooltip="Portfolio"><i class="fa-solid fa-folder-open"></i></a>
-            <a href="create.html" data-tooltip="Create"><i class="fa-solid fa-wand-magic-sparkles"></i></a>
+  <nav id="navbar" class="site-nav">
+    <div class="wrap nav-wrap">
+      <a href="index.html" class="nav-brand">Arun Karki<span class="nav-brand-dot" aria-hidden="true"></span></a>
+      <div class="nav-links" id="primary-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="portfolio.html">Work</a>
+        <a href="mentorship.html">Mentorship</a>
+        <a href="create.html">Studio</a>
+      </div>
+      <div class="nav-actions">
+        <a href="cv.html" class="btn btn-secondary btn-sm">CV</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Contact</a>
+        <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Kirtipur, Kathmandu · Full-Cycle Web Developer, Vibe Coder &amp; Designer</span>
+          <h1 class="hero-title">From concept to<br /><em>shipped</em> web products.</h1>
+          <p class="hero-lead">
+            I am Arun Karki — a web developer, vibe coder, graphic designer, and digital strategist. Every site and
+            platform in my portfolio is built end-to-end: not just visual UI, but full working code, product logic, and
+            live deployment.
+          </p>
+          <div class="hero-actions">
+            <a href="portfolio.html" class="btn btn-primary btn-lg">Explore Selected Work</a>
+            <a href="contact.html" class="btn btn-secondary btn-lg">Start a Project</a>
+            <a href="cv.html" class="btn btn-ghost">View Curriculum Vitae</a>
+          </div>
+          <div class="hero-meta-bar">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Current Venture</span>
+              <span class="hero-meta-value"><a href="https://www.instagram.com/imak_story/" target="_blank"
+                  rel="noopener noreferrer" style="border-bottom: 1px solid var(--border-strong);">IMAK Story</a>
+                (Clothing Brand)</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Core Focus</span>
+              <span class="hero-meta-value">End-to-End Web Builds, Vibe Coding &amp; Branding</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Availability</span>
+              <span class="hero-meta-value">Open for Select Collaborations</span>
+            </div>
+          </div>
         </div>
-        <div class="nav-cta">
-            <a href="contact.html" class="btn-nav-icon" data-tooltip="Hire Me"><i
-                    class="fa-solid fa-comment-dots"></i></a>
+
+        <div class="portrait-frame">
+          <img src="profile.jpg" alt="Arun Karki portrait set against a line illustration of Kathmandu Valley" />
+          <div class="portrait-caption">
+            <span>Arun Karki</span>
+            <span>27.6781 N, 85.2775 E</span>
+          </div>
         </div>
-    </nav>
+      </div>
+    </section>
 
-    <main>
-        <!-- HERO SECTION -->
-        <section class="hero">
-            <div class="hero-content">
-                <h1 class="heading-clash">Arun Karki</h1>
-                <div class="typewriter-container">
-                    <span id="typewriter"></span><span class="cursor" style="color: var(--accent-amber);">|</span>
-                </div>
-                <p
-                    style="text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 3rem;">
-                    📍 Kirtipur, Kathmandu, Nepal 🇳🇵
-                </p>
+    <!-- Key Metrics -->
+    <section class="stats-strip" aria-label="Career Highlights">
+      <div class="stat-cell">
+        <div class="stat-num">7+</div>
+        <div class="stat-label">Years Experience (2019–2026)</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">20+</div>
+        <div class="stat-label">Projects Delivered</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">200+</div>
+        <div class="stat-label">Students Mentored</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Industries Served</div>
+      </div>
+    </section>
 
-                <div class="hero-cta">
-                    <a href="portfolio.html" class="btn-premium btn-primary">View My Work</a>
-                    <a href="contact.html" class="btn-premium btn-secondary">Hire Me</a>
-                </div>
+    <!-- Practice & Philosophy -->
+    <section class="section">
+      <div class="wrap grid-2">
+        <div class="reveal">
+          <span class="eyebrow">Practice &amp; Background</span>
+          <h2 style="margin-top: 1rem; margin-bottom: 1.25rem;">Grounded in communication. Driven by craft.</h2>
+          <p style="margin-bottom: 1.25rem;">
+            My career began on the front lines of customer operations and fintech quality assurance at Kantipur Jobs,
+            Fonepay, VoxCrow, and N-Cash. Leading support teams taught me how users actually think, where systems break,
+            and why clarity always outperforms complexity.
+          </p>
+          <p style="margin-bottom: 2rem;">
+            Today, alongside building my clothing brand <a href="https://www.instagram.com/imak_story/" target="_blank"
+              rel="noopener noreferrer"
+              style="border-bottom: 1px solid var(--border-strong); color: var(--ink-primary);">IMAK Story</a> and
+            teaching Computer Science at Kirti Secondary Boarding School, I combine graphic design, vibe coding, and
+            full-cycle web development to ship complete working sites, LMS/HRM platforms, and browser tools from scratch
+            to production.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center;">
+            <a href="about.html" class="btn btn-secondary">Read Full Story</a>
+            <a href="experience.html" class="btn btn-ghost">View Work Timeline</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <span class="badge badge-pine" style="margin-bottom: 1.25rem;">Current Venture</span>
+          <h3 style="margin-bottom: 0.35rem;">IMAK Story &middot; Clothing Brand</h3>
+          <p class="mono-meta" style="margin-bottom: 1.25rem;"><a href="https://www.instagram.com/imak_story/"
+              target="_blank" rel="noopener noreferrer"
+              style="border-bottom: 1px solid var(--border-strong);">@imak_story</a> &middot; Jan 2026 — Present</p>
+          <p style="padding-top: 1.25rem; border-top: 1px solid var(--border); margin-bottom: 1.5rem;">
+            Building and directing my clothing brand IMAK Story — leading apparel design, visual identity, social
+            storytelling, and digital marketing alongside independent web development commissions.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Clothing Brand</span>
+            <span class="tag">Apparel Design</span>
+            <span class="tag">Web Development</span>
+            <span class="tag">Digital Marketing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section section-stone">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Capabilities</span>
+            <h2 style="margin-top: 0.75rem;">Disciplines &amp; Services</h2>
+          </div>
+          <a href="skills.html" class="btn btn-ghost">Explore Full Toolkit</a>
+        </div>
+
+        <div class="capability-grid reveal">
+          <div class="capability-item">
+            <span class="capability-num">01 / DESIGN</span>
+            <h3>Graphic Design &amp; Branding</h3>
+            <p>Cohesive visual identities, print layouts, institutional collateral, and social media creative built in
+              Canva and modern design systems.</p>
+          </div>
+          <div class="capability-item">
+            <span class="capability-num">02 / ENGINEERING</span>
+            <h3>End-to-End Web &amp; App Development</h3>
+            <p>Full-cycle building and deployment of live websites, e-commerce storefronts, and functional LMS/HRM
+              systems — not just static UI mockups.</p>
+          </div>
+          <div class="capability-item">
+            <span class="capability-num">03 / RAPID BUILDING</span>
+            <h3>Vibe Coding &amp; Product Architecture</h3>
+            <p>Turning ideas into working software fast through AI-augmented vibe coding, clean interactive flows, and
+              practical customer-first architecture.</p>
+          </div>
+          <div class="capability-item">
+            <span class="capability-num">04 / GROWTH</span>
+            <h3>Digital Marketing &amp; SEO</h3>
+            <p>Content strategy, search visibility, and structured campaign creatives designed to connect brands with
+              their audience measurably.</p>
+          </div>
+          <div class="capability-item">
+            <span class="capability-num">05 / OPERATIONS</span>
+            <h3>Team &amp; CX Leadership</h3>
+            <p>Call center supervision, performance assurance, escalation workflows, and technical operations management
+              across payment and service teams.</p>
+          </div>
+          <div class="capability-item">
+            <span class="capability-num">06 / EDUCATION</span>
+            <h3>Teaching &amp; Mentorship</h3>
+            <p>Secondary ICT curriculum modernization and hands-on technical mentorship for over 200 students in
+              Kirtipur.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Selected Work</span>
+            <h2 style="margin-top: 0.75rem;">Featured Projects</h2>
+          </div>
+          <a href="portfolio.html" class="btn btn-ghost">View All Work</a>
+        </div>
+
+        <div class="project-grid reveal">
+          <a href="https://sarvasys.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card">
+            <div class="project-plate plate-slate">
+              <div class="plate-grid-bg"></div>
+              <div class="plate-top">
+                <span>01 / WEB PLATFORM</span>
+                <span>LMS</span>
+              </div>
+              <div class="plate-center">
+                <div class="plate-center-title">Sarvasys LMS</div>
+                <div class="plate-center-domain">sarvasys.netlify.app</div>
+              </div>
             </div>
-
-            <div class="scroll-indicator-container">
-                <p class="scroll-text">Scroll to Explore</p>
-                <div class="mouse-indicator">
-                    <div class="mouse-wheel"></div>
+            <div class="project-body">
+              <div class="project-body-head">
+                <h3>Sarvasys LMS</h3>
+                <span class="badge badge-pine">Web App</span>
+              </div>
+              <p>Full-stack product-knowledge Learning Management System developed and deployed end-to-end to train
+                support and delivery teams on offerings and workflows.</p>
+              <div class="project-foot">
+                <div class="tag-list">
+                  <span class="tag">Full Build</span>
+                  <span class="tag">LMS</span>
                 </div>
+                <span class="project-link-hint">
+                  Open Live
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M4 12L12 4M6 4h6v6" />
+                  </svg>
+                </span>
+              </div>
             </div>
-        </section>
+          </a>
 
-        <!-- ABOUT TEASER SECTION -->
-        <section class="container"
-            style="background: radial-gradient(circle at 90% 50%, rgba(232, 164, 48, 0.02) 0%, transparent 40%);">
-            <div class="grid-cols-2">
-                <div class="about-img-container">
-                    <img src="profile.jpg"
-                        style="width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; border: 1px solid var(--border-subtle);"
-                        alt="Arun Karki">
-                </div>
-
-                <div class="about-content">
-                    <p
-                        style="color: var(--accent-amber); font-family: var(--font-heading); font-weight: 500; font-size: 0.8rem; margin-bottom: 1rem; letter-spacing: 0.2em;">
-                        THE CREATIVE FORCE</p>
-                    <h2 class="heading-clash" style="margin-bottom: 2rem;">Blending Design with Strategy</h2>
-                    <p style="margin-bottom: 2rem; color: var(--text-muted);">
-                        I specialize in creating digital experiences that are visually stunning and business-oriented.
-                        From Kirtipur to the world, I help brands bridge the gap between imagination and technical
-                        execution.
-                    </p>
-
-                    <div style="display: flex; flex-direction: column; gap: 2rem;">
-                        <div class="stats-grid">
-                            <div class="stat-item">
-                                <h2 class="heading-clash" data-target="7">7+</h2>
-                                <p style="font-size: 0.6rem; color: var(--text-muted); text-transform: uppercase;">Years
-                                    Exp</p>
-                            </div>
-                            <div class="stat-item">
-                                <h2 class="heading-clash" data-target="3">3+</h2>
-                                <p style="font-size: 0.6rem; color: var(--text-muted); text-transform: uppercase;">
-                                    Projects</p>
-                            </div>
-                            <div class="stat-item">
-                                <h2 class="heading-clash" data-target="5">5+</h2>
-                                <p style="font-size: 0.6rem; color: var(--text-muted); text-transform: uppercase;">
-                                    Industries</p>
-                            </div>
-                        </div>
-
-                        <div style="text-align: center;">
-                            <a href="about.html" class="btn-premium btn-secondary" style="display: inline-block;">Learn
-                                More</a>
-                        </div>
-                    </div>
-                </div>
+          <a href="https://sarvasysgrm.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card">
+            <div class="project-plate plate-pine">
+              <div class="plate-grid-bg"></div>
+              <div class="plate-top">
+                <span>02 / WEB PLATFORM</span>
+                <span>HRM</span>
+              </div>
+              <div class="plate-center">
+                <div class="plate-center-title">Sarvasys HRM</div>
+                <div class="plate-center-domain">sarvasysgrm.netlify.app</div>
+              </div>
             </div>
-        </section>
-
-        <!-- SKILLS HIGHLIGHT SECTION -->
-        <section class="container" style="text-align: center;">
-            <p
-                style="color: var(--accent-amber); font-family: var(--font-heading); font-weight: 500; font-size: 0.8rem; margin-bottom: 1rem; letter-spacing: 0.2em;">
-                CORE CAPABILITIES</p>
-            <h2 class="heading-clash" style="margin-bottom: 5rem;">What I Bring to the Table</h2>
-
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <i class="fas fa-palette"
-                        style="font-size: 2rem; color: var(--accent-amber); margin-bottom: 1.5rem;"></i>
-                    <h3 class="heading-clash">Graphic Design</h3>
-                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Branding, Canva, & Social
-                        Media Strategy.</p>
+            <div class="project-body">
+              <div class="project-body-head">
+                <h3>Sarvasys HRM</h3>
+                <span class="badge badge-pine">Operations</span>
+              </div>
+              <p>Complete Human Resource Management application engineered and shipped to align onboarding, competency
+                tracking, and customer delivery.</p>
+              <div class="project-foot">
+                <div class="tag-list">
+                  <span class="tag">Full Build</span>
+                  <span class="tag">HRM</span>
                 </div>
-                <div class="skill-category">
-                    <i class="fas fa-code"
-                        style="font-size: 2rem; color: var(--accent-amber); margin-bottom: 1.5rem;"></i>
-                    <h3 class="heading-clash">Web Dev</h3>
-                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Modern, clean, and
-                        responsive UI/UX.</p>
+                <span class="project-link-hint">
+                  Open Live
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M4 12L12 4M6 4h6v6" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://www.salvinia.edu.np/" target="_blank" rel="noopener noreferrer" class="project-card">
+            <div class="project-plate plate-terracotta">
+              <div class="plate-grid-bg"></div>
+              <div class="plate-top">
+                <span>03 / EDUCATION</span>
+                <span>BRANDING &amp; WEB</span>
+              </div>
+              <div class="plate-center">
+                <div class="plate-center-title">Salvinia Academy</div>
+                <div class="plate-center-domain">salvinia.edu.np</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-body-head">
+                <h3>Salvinia Academy</h3>
+                <span class="badge badge-accent">Branding</span>
+              </div>
+              <p>End-to-end institutional website developed and deployed alongside the school's brand identity and
+                curriculum presentation.</p>
+              <div class="project-foot">
+                <div class="tag-list">
+                  <span class="tag">Web Dev</span>
+                  <span class="tag">Brand Identity</span>
                 </div>
-                <div class="skill-category">
-                    <i class="fas fa-bullhorn"
-                        style="font-size: 2rem; color: var(--accent-amber); margin-bottom: 1.5rem;"></i>
-                    <h3 class="heading-clash">Digital Marketing</h3>
-                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Full-funnel strategies
-                        and SEO.</p>
+                <span class="project-link-hint">
+                  Open Live
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M4 12L12 4M6 4h6v6" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://tibcarpet.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card">
+            <div class="project-plate plate-stone">
+              <div class="plate-grid-bg"></div>
+              <div class="plate-top">
+                <span>04 / E-COMMERCE</span>
+                <span>CRAFT SHOWCASE</span>
+              </div>
+              <div class="plate-center">
+                <div class="plate-center-title">Tibetan Rugs</div>
+                <div class="plate-center-domain">tibcarpet.netlify.app</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-body-head">
+                <h3>Tibetan Rugs &amp; Carpets</h3>
+                <span class="badge">Web Dev</span>
+              </div>
+              <p>Complete e-commerce showcase developed and shipped from concept to live storefront, pairing traditional
+                Himalayan craft with modern web functionality.</p>
+              <div class="project-foot">
+                <div class="tag-list">
+                  <span class="tag">Full Build</span>
+                  <span class="tag">E-Commerce</span>
                 </div>
-                <div class="skill-category">
-                    <i class="fas fa-headset"
-                        style="font-size: 2rem; color: var(--accent-amber); margin-bottom: 1.5rem;"></i>
-                    <h3 class="heading-clash">Support</h3>
-                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Managing customer
-                        experience and operations.</p>
-                </div>
+                <span class="project-link-hint">
+                  Open Live
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M4 12L12 4M6 4h6v6" />
+                  </svg>
+                </span>
+              </div>
             </div>
+          </a>
+        </div>
+      </div>
+    </section>
 
-            <div style="margin-top: 5rem;">
-                <a href="skills.html" class="btn-premium btn-secondary">See Full Toolkit</a>
-            </div>
-        </section>
+    <!-- Interactive Tool & Mentorship Feature -->
+    <section class="section section-stone">
+      <div class="wrap grid-2 grid-2-top">
+        <div class="card reveal">
+          <span class="badge badge-accent" style="margin-bottom: 1rem;">Interactive Tool</span>
+          <h3 style="margin-bottom: 0.75rem;">Nepali Calendar Studio</h3>
+          <p style="margin-bottom: 1.5rem;">
+            A browser-based Bikram Sambat (2083 BS) print-ready calendar generator built with custom typography, dual
+            BS/AD date layout, organizational branding, and instant PDF export.
+          </p>
+          <a href="create.html" class="btn btn-primary">Launch Studio</a>
+        </div>
 
-        <!-- FEATURED PROJECTS SECTION -->
-        <section class="container"
-            style="background: var(--bg-card); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
-            <div
-                style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 5rem; flex-wrap: wrap; gap: 2rem;">
-                <div>
-                    <p
-                        style="color: var(--accent-amber); font-family: var(--font-heading); font-weight: 500; font-size: 0.8rem; margin-bottom: 1rem; letter-spacing: 0.2em;">
-                        RECENT WORK</p>
-                    <h2 class="heading-clash">Featured Projects</h2>
-                </div>
-                <a href="portfolio.html" class="btn-premium btn-primary">Visit Portfolio</a>
-            </div>
+        <div class="card reveal">
+          <span class="badge badge-pine" style="margin-bottom: 1rem;">Giving Back</span>
+          <h3 style="margin-bottom: 0.75rem;">ICT Teaching &amp; Mentorship</h3>
+          <p style="margin-bottom: 1.5rem;">
+            Two years at Kirti Secondary Boarding School modernizing ICT instruction and mentoring over 200 students in
+            practical digital literacy and creative problem solving.
+          </p>
+          <a href="mentorship.html" class="btn btn-secondary">Explore Mentorship</a>
+        </div>
+      </div>
+    </section>
 
-            <div class="skills-grid">
-                <a href="https://tibcarpet.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-decoration:none;color:inherit;padding:2rem;text-align:center;min-height:200px;">
-                    <h3 class="heading-clash">Tibetan Rugs</h3>
-                    <p style="font-size: 0.7rem; color: var(--accent-amber); margin-top:0.5rem;">ECOMMERCE & WEB DEV</p>
-                </a>
-                <a href="https://www.facebook.com/motherscastle111" target="_blank" rel="noopener noreferrer" class="project-card" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-decoration:none;color:inherit;padding:2rem;text-align:center;min-height:200px;">
-                    <h3 class="heading-clash">Mother's Castle</h3>
-                    <p style="font-size: 0.7rem; color: var(--accent-amber); margin-top:0.5rem;">MARKETING & GRAPHICS</p>
-                </a>
-                <a href="https://www.salvinia.edu.np/" target="_blank" rel="noopener noreferrer" class="project-card" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-decoration:none;color:inherit;padding:2rem;text-align:center;min-height:200px;">
-                    <h3 class="heading-clash">Salvinia Academy</h3>
-                    <p style="font-size: 0.7rem; color: var(--accent-amber); margin-top:0.5rem;">BRANDING & WEB DEV</p>
-                </a>
-                <a href="https://sarvasys.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-decoration:none;color:inherit;padding:2rem;text-align:center;min-height:200px;">
-                    <h3 class="heading-clash">Sarvasys LMS</h3>
-                    <p style="font-size: 0.7rem; color: var(--accent-amber); margin-top:0.5rem;">LMS PLATFORM</p>
-                </a>
-                <a href="https://sarvasysgrm.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-card" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-decoration:none;color:inherit;padding:2rem;text-align:center;min-height:200px;">
-                    <h3 class="heading-clash">Sarvasys HRM</h3>
-                    <p style="font-size: 0.7rem; color: var(--accent-amber); margin-top:0.5rem;">HRM PLATFORM</p>
-                </a>
-            </div>
-        </section>
+    <!-- CTA Band -->
+    <section class="section section-dark">
+      <div class="wrap"
+        style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+        <div style="max-width: 620px;">
+          <span class="eyebrow" style="color: #E38B7B;">Let's Collaborate</span>
+          <h2 style="margin-top: 0.9rem; margin-bottom: 0.9rem;">Have a website, brand, or digital product in mind?</h2>
+          <p>Available for freelance commissions, web development, visual branding, and technical team consulting in
+            Kathmandu and worldwide.</p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+          <a href="contact.html" class="btn btn-accent btn-lg">Start a Conversation</a>
+          <a href="https://wa.me/9779861899728" target="_blank" rel="noopener noreferrer"
+            class="btn btn-dark-outline btn-lg">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        <!-- EXPERIENCE GLIMPSE SECTION -->
-        <section class="container" style="text-align: center;">
-            <p
-                style="color: var(--accent-amber); font-family: var(--font-heading); font-weight: 500; font-size: 0.8rem; margin-bottom: 1rem; letter-spacing: 0.2em;">
-                PROFESSIONAL JOURNEY</p>
-            <h2 class="heading-clash" style="margin-bottom: 4rem;">Years of Dedication</h2>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">Arun Karki</a>
+          <p class="footer-desc">
+            Graphic Designer, Web Developer, Digital Marketer, and Educator based in Kirtipur, Kathmandu, Nepal.
+          </p>
+          <div class="footer-social">
+            <a href="https://github.com/Hemulen-ak" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/arun-karki-649a8a423/" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="mailto:info.arunkarki@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+            </a>
+            <a href="https://wa.me/9779861899728" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+            </a>
+          </div>
+        </div>
 
-            <div
-                style="max-width: 800px; margin: 0 auto; background: var(--bg-card); padding: clamp(1.5rem, 5vw, 3rem); border: 1px solid var(--border-subtle); display: flex; flex-direction: column; gap: 1rem; text-align: left;">
-                <span
-                    style="color: var(--accent-amber); font-family: var(--font-heading); font-weight: 700; font-size: 0.7rem;">CURRENT
-                    ROLE</span>
-                <h3 class="heading-clash">Freelance Creative</h3>
-                <p style="color: var(--text-muted);">IMAK • 2026 - Present</p>
-                <p
-                    style="font-size: 0.9rem; border-top: 1px solid var(--border-subtle); padding-top: 1.5rem; margin-top: 1.5rem;">
-                    Delivering end-to-end digital solutions including graphic design, web development, and digital
-                    marketing strategy for diverse clients.</p>
-                <div style="margin-top: 2rem;">
-                    <a href="experience.html"
-                        style="color: var(--accent-amber); text-decoration: none; font-family: var(--font-heading); font-size: 0.8rem; letter-spacing: 0.1em; border-bottom: 1px solid var(--accent-amber);">VIEW
-                        FULL TIMELINE</a>
-                </div>
-            </div>
-        </section>
+        <div>
+          <div class="footer-col-title">Navigation</div>
+          <div class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="portfolio.html">Work</a>
+            <a href="mentorship.html">Mentorship</a>
+          </div>
+        </div>
 
-        <!-- FINAL CTA SECTION -->
-        <section class="container" style="padding-bottom: 10rem;">
-            <div
-                style="background: radial-gradient(circle at center, var(--accent-gold-glow) 0%, transparent 70%); padding: clamp(2rem, 10vw, 6rem); border: 1px solid var(--accent-amber); text-align: center; position: relative; overflow: hidden;">
-                <h2 class="heading-clash" style="margin-bottom: 3rem;">Let's Build Your Vision Together.</h2>
-                <a href="contact.html" class="btn-premium btn-primary">Start a Conversation</a>
-            </div>
-        </section>
-    </main>
+        <div>
+          <div class="footer-col-title">Tools &amp; Contact</div>
+          <div class="footer-nav">
+            <a href="create.html">Calendar Studio</a>
+            <a href="cv.html">Curriculum Vitae</a>
+            <a href="contact.html">Contact Form</a>
+            <a href="mailto:info.arunkarki@gmail.com">info.arunkarki@gmail.com</a>
+            <a href="tel:+9779861899728">+977 9861899728</a>
+          </div>
+        </div>
+      </div>
 
-    <footer
-        style="padding: 4rem var(--site-padding); background: var(--bg-card); border-top: 1px solid var(--border-subtle); text-align: center;">
-        <p style="font-size: 0.8rem; letter-spacing: 0.1em; color: var(--text-muted);">© 2026 Arun Karki |
-            arunkarki1023.com.np</p>
-    </footer>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Arun Karki &middot; arunkarki1023.com.np</span>
+        <span>Kirtipur, Kathmandu, Nepal</span>
+      </div>
+    </div>
+  </footer>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>

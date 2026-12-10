@@ -1,268 +1,485 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV - Arun Karki</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
-            color: #1a1a2e;
-            background: #f5f5f5;
-            line-height: 1.6;
-            padding: 2rem;
-        }
-        .page {
-            max-width: 210mm;
-            margin: 0 auto;
-            background: #fff;
-            box-shadow: 0 4px 24px rgba(0,0,0,0.1);
-            overflow: hidden;
-        }
-        .header {
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-            color: #fff;
-            padding: 3rem 2.5rem 2rem 2.5rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-        }
-        .header h1 {
-            font-size: 2.4rem;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            margin-bottom: 0.3rem;
-        }
-        .header .title {
-            font-size: 1rem;
-            color: #f5a623;
-            font-weight: 500;
-        }
-        .header .contact {
-            text-align: right;
-            font-size: 0.8rem;
-            line-height: 1.8;
-            color: #ccc;
-        }
-        .header .contact a {
-            color: #f5a623;
-            text-decoration: none;
-        }
-        .body-content {
-            padding: 2.5rem;
-            display: grid;
-            grid-template-columns: 1fr 2fr;
-            gap: 2rem;
-        }
-        .sidebar h3 {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            color: #f5a623;
-            margin-bottom: 0.75rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 2px solid #f5a623;
-        }
-        .sidebar .section {
-            margin-bottom: 2rem;
-        }
-        .skill-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-        }
-        .skill-tag {
-            background: #f0f0f0;
-            padding: 0.25rem 0.6rem;
-            font-size: 0.75rem;
-            border-radius: 4px;
-            color: #333;
-        }
-        .main-content h3 {
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            color: #f5a623;
-            margin-bottom: 0.75rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 2px solid #f5a623;
-        }
-        .main-content .section {
-            margin-bottom: 1.75rem;
-        }
-        .exp-item {
-            margin-bottom: 1.25rem;
-        }
-        .exp-item:last-child { margin-bottom: 0; }
-        .exp-item h4 {
-            font-size: 1rem;
-            font-weight: 600;
-        }
-        .exp-item .meta {
-            font-size: 0.8rem;
-            color: #666;
-            margin: 0.15rem 0 0.4rem 0;
-        }
-        .exp-item .meta .company { color: #1a1a2e; font-weight: 500; }
-        .exp-item p {
-            font-size: 0.85rem;
-            color: #444;
-        }
-        .edu-item {
-            margin-bottom: 1rem;
-        }
-        .edu-item h4 { font-size: 1rem; }
-        .edu-item .meta { font-size: 0.8rem; color: #666; }
-        .lang-item {
-            display: flex;
-            justify-content: space-between;
-            font-size: 0.85rem;
-            padding: 0.3rem 0;
-            border-bottom: 1px solid #eee;
-        }
-        .lang-item:last-child { border-bottom: none; }
-        .lang-item .level { color: #666; font-size: 0.75rem; }
-        .print-btn {
-            display: block;
-            width: fit-content;
-            margin: 1.5rem auto;
-            padding: 0.8rem 2rem;
-            background: #1a1a2e;
-            color: #fff;
-            border: none;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            cursor: pointer;
-            transition: 0.3s;
-        }
-        .print-btn:hover { background: #f5a623; }
-        @media print {
-            body { padding: 0; background: #fff; }
-            .page { box-shadow: none; max-width: 100%; }
-            .print-btn { display: none; }
-            .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-            .skill-tag { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-        }
-        @media screen and (max-width: 700px) {
-            body { padding: 1rem; }
-            .header { padding: 2rem 1.5rem; flex-direction: column; }
-            .header .contact { text-align: left; }
-            .body-content { grid-template-columns: 1fr; padding: 1.5rem; }
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curriculum Vitae — Arun Karki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,wght@0,500;0,600;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="profile%201.jpg" />
+  <style>
+    :root {
+      --bg-paper: #F7F5F0;
+      --bg-stone: #EDE9E0;
+      --bg-surface: #FFFFFF;
+      --ink-primary: #181A18;
+      --ink-secondary: #4D5049;
+      --ink-muted: #73766E;
+      --accent: #9E3828;
+      --border: #DDD8CE;
+      --font-display: 'Newsreader', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink-primary);
+      background: var(--bg-paper);
+      line-height: 1.55;
+      padding: 2rem 1rem 3rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 0.6rem 1.25rem;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-back {
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-back:hover {
+      border-color: var(--ink-primary);
+    }
+
+    .btn-print {
+      background: var(--ink-primary);
+      color: var(--bg-surface);
+      border: 1px solid var(--ink-primary);
+    }
+
+    .btn-print:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .page {
+      max-width: 210mm;
+      margin: 0 auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(24, 26, 24, 0.06);
+      overflow: hidden;
+    }
+
+    .cv-header {
+      background: var(--ink-primary);
+      color: var(--bg-surface);
+      padding: 2.25rem 2.25rem 1.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .cv-header h1 {
+      font-family: var(--font-display);
+      font-size: 2.35rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      margin-bottom: 0.4rem;
+    }
+
+    .cv-header .role {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #E38B7B;
+    }
+
+    .cv-header .contact {
+      text-align: right;
+      font-size: 0.8rem;
+      line-height: 1.75;
+      color: rgba(247, 245, 240, 0.82);
+    }
+
+    .cv-header .contact a {
+      color: var(--bg-surface);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(247, 245, 240, 0.25);
+    }
+
+    .cv-body {
+      padding: 2rem 2.25rem;
+      display: grid;
+      grid-template-columns: 1fr 2.05fr;
+      gap: 2.25rem;
+    }
+
+    .cv-section {
+      margin-bottom: 1.6rem;
+    }
+
+    .cv-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-section-title {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .skill-tag {
+      background: var(--bg-stone);
+      border: 1px solid var(--border);
+      padding: 0.22rem 0.52rem;
+      font-size: 0.72rem;
+      border-radius: 3px;
+      color: var(--ink-primary);
+    }
+
+    .lang-item {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      padding: 0.32rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lang-item:last-child {
+      border-bottom: none;
+    }
+
+    .lang-item .level {
+      color: var(--ink-muted);
+      font-size: 0.74rem;
+    }
+
+    .project-mini {
+      margin-bottom: 0.75rem;
+      font-size: 0.78rem;
+    }
+
+    .project-mini strong {
+      display: block;
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .project-mini span {
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+    }
+
+    .exp-item {
+      margin-bottom: 1.15rem;
+    }
+
+    .exp-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .exp-item h4 {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .exp-date {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+    }
+
+    .exp-company {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .exp-item p {
+      font-size: 0.8rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .summary-text {
+      font-size: 0.82rem;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: #FFFFFF;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .page {
+        box-shadow: none;
+        border: none;
+        max-width: 100%;
+      }
+
+      .cv-header,
+      .skill-tag {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media screen and (max-width: 720px) {
+      .cv-header {
+        padding: 1.75rem 1.5rem;
+      }
+
+      .cv-header .contact {
+        text-align: left;
+      }
+
+      .cv-body {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+        gap: 1.5rem;
+      }
+    }
+  </style>
 </head>
+
 <body>
-    <button class="print-btn" onclick="window.print()"><i class="fas fa-download"></i> Download PDF / Print</button>
-    <div class="page">
-        <div class="header">
-            <div>
-                <h1>Arun Karki</h1>
-                <div class="title">Graphic Designer</div>
-                <div class="title" style="font-weight:300;color:#e0e0e0;">Web Developer &middot; Digital Marketer &middot; Customer Support</div>
-            </div>
-            <div class="contact">
-                Kirtipur, Kathmandu, Nepal<br>
-                <a href="tel:+9779861899728">+977 9861899728</a><br>
-                <a href="mailto:info.arunkarki@gmail.com">info.arunkarki@gmail.com</a><br>
-                <a href="mailto:aronkarkee@gmail.com">aronkarkee@gmail.com</a><br>
-                <a href="https://wa.me/9779861899728" target="_blank">WhatsApp</a> &middot;
-                <a href="https://arunkarki1023.com.np">arunkarki1023.com.np</a>
-            </div>
-        </div>
-
-        <div class="body-content">
-            <div class="sidebar">
-                <div class="section">
-                    <h3>Skills</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Graphic Design</span>
-                        <span class="skill-tag">Web Development</span>
-                        <span class="skill-tag">Digital Marketing</span>
-                        <span class="skill-tag">UI/UX Design</span>
-                        <span class="skill-tag">Branding</span>
-                        <span class="skill-tag">SEO</span>
-                        <span class="skill-tag">Social Media Strategy</span>
-                        <span class="skill-tag">Customer Support</span>
-                        <span class="skill-tag">Team Leadership</span>
-                        <span class="skill-tag">LMS / HRM Platforms</span>
-                    </div>
-                </div>
-
-                <div class="section">
-                    <h3>Languages</h3>
-                    <div class="lang-item">
-                        <span>Nepali</span>
-                        <span class="level">Native</span>
-                    </div>
-                    <div class="lang-item">
-                        <span>English</span>
-                        <span class="level">Professional</span>
-                    </div>
-                    <div class="lang-item">
-                        <span>Hindi</span>
-                        <span class="level">Professional</span>
-                    </div>
-                </div>
-
-                <div class="section">
-                    <h3>Interests</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Motorcycling</span>
-                        <span class="skill-tag">Football</span>
-                        <span class="skill-tag">Esports</span>
-                        <span class="skill-tag">Photography</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="main-content">
-                <div class="section">
-                    <h3>Professional Experience</h3>
-                    <div class="exp-item">
-                        <h4>Freelance Creative</h4>
-                        <div class="meta"><span class="company">IMAK</span> &middot; JAN 2026 &ndash; Present</div>
-                        <p>Delivering end-to-end digital solutions including graphic design, web development, and digital marketing strategy for diverse clients.</p>
-                    </div>
-                    <div class="exp-item">
-                        <h4>Team Lead</h4>
-                        <div class="meta"><span class="company">Sarvasys</span> &middot; MAY 2026 &ndash; JUL 2026</div>
-                        <p>Led the team towards customer success, built and managed LMS &amp; HRM platforms, and oversaw all tech-related operations while handling the call center team.</p>
-                    </div>
-                    <div class="exp-item">
-                        <h4>Computer Teacher</h4>
-                        <div class="meta"><span class="company">Kirti Secondary Boarding School</span> &middot; JAN 2024 &ndash; JAN 2026</div>
-                        <p>Mentored secondary level students in computer science, digital literacy, and creative tools.</p>
-                    </div>
-                    <div class="exp-item">
-                        <h4>Call Center Supervisor</h4>
-                        <div class="meta"><span class="company">N-Cash Digital Wallet</span> &middot; AUG 2023 &ndash; OCT 2023</div>
-                        <p>Supervised customer support operations and team performance for the digital payment platform.</p>
-                    </div>
-                    <div class="exp-item">
-                        <h4>Call Center Supervisor</h4>
-                        <div class="meta"><span class="company">VoxCrow</span> &middot; JAN 2023 &ndash; AUG 2023</div>
-                        <p>Led customer experience teams and optimized communication workflows.</p>
-                    </div>
-                    <div class="exp-item">
-                        <h4>Performance Assurance Officer</h4>
-                        <div class="meta"><span class="company">Fonepay</span> &middot; OCT 2021 &ndash; JUN 2022</div>
-                        <p>Focused on quality assurance and service excellence for Nepal's largest payment network.</p>
-                    </div>
-                    <div class="exp-item">
-                        <h4>Customer Support Executive</h4>
-                        <div class="meta"><span class="company">Kantipur Jobs</span> &middot; JAN 2019 &ndash; SEP 2021</div>
-                        <p>Managing diverse recruitment and customer support operations as part of my initial professional foundation.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <div class="toolbar">
+    <a href="index.html" class="btn-back">Back to Portfolio</a>
+    <div style="display: flex; gap: 0.6rem;">
+      <a href="AK.pdf" target="_blank" rel="noopener noreferrer" class="btn-back">Saved PDF</a>
+      <button type="button" class="btn-print" onclick="window.print()">Print / Save PDF</button>
     </div>
+  </div>
+
+  <div class="page">
+    <header class="cv-header">
+      <div>
+        <h1>Arun Karki</h1>
+        <div class="role">Web Developer &middot; Vibe Coder &middot; Graphic Designer &middot; Digital Marketer</div>
+      </div>
+      <div class="contact">
+        Kirtipur, Kathmandu, Nepal<br />
+        <a href="tel:+9779861899728">+977 9861899728</a><br />
+        <a href="mailto:info.arunkarki@gmail.com">info.arunkarki@gmail.com</a><br />
+        <a href="mailto:aronkarkee@gmail.com">aronkarkee@gmail.com</a><br />
+        <a href="https://arunkarki1023.com.np">arunkarki1023.com.np</a>
+      </div>
+    </header>
+
+    <div class="cv-body">
+      <aside>
+        <div class="cv-section">
+          <h3 class="cv-section-title">Core Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">End-to-End Web Dev</span>
+            <span class="skill-tag">Vibe Coding</span>
+            <span class="skill-tag">Graphic Design</span>
+            <span class="skill-tag">UI/UX Design</span>
+            <span class="skill-tag">Branding</span>
+            <span class="skill-tag">Digital Marketing</span>
+            <span class="skill-tag">SEO</span>
+            <span class="skill-tag">LMS / HRM Platforms</span>
+            <span class="skill-tag">Customer Operations</span>
+            <span class="skill-tag">Team Leadership</span>
+            <span class="skill-tag">ICT Instruction</span>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h3 class="cv-section-title">Selected Projects</h3>
+          <div class="project-mini">
+            <strong>IMAK Story</strong>
+            <span>Clothing Brand &middot; @imak_story</span>
+          </div>
+          <div class="project-mini">
+            <strong>Sarvasys LMS</strong>
+            <span>sarvasys.netlify.app</span>
+          </div>
+          <div class="project-mini">
+            <strong>Sarvasys HRM</strong>
+            <span>sarvasysgrm.netlify.app</span>
+          </div>
+          <div class="project-mini">
+            <strong>Salvinia Academy</strong>
+            <span>salvinia.edu.np</span>
+          </div>
+          <div class="project-mini">
+            <strong>Tibetan Rugs &amp; Carpets</strong>
+            <span>tibcarpet.netlify.app</span>
+          </div>
+          <div class="project-mini">
+            <strong>Mother's Castle</strong>
+            <span>Marketing &amp; Visual Creative</span>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h3 class="cv-section-title">Languages</h3>
+          <div class="lang-item">
+            <span>Nepali</span>
+            <span class="level">Native</span>
+          </div>
+          <div class="lang-item">
+            <span>English</span>
+            <span class="level">Professional</span>
+          </div>
+          <div class="lang-item">
+            <span>Hindi</span>
+            <span class="level">Professional</span>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h3 class="cv-section-title">Interests</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Motorcycling</span>
+            <span class="skill-tag">Football</span>
+            <span class="skill-tag">Esports</span>
+            <span class="skill-tag">Photography</span>
+          </div>
+        </div>
+      </aside>
+
+      <section>
+        <div class="cv-section">
+          <h3 class="cv-section-title">Profile</h3>
+          <p class="summary-text">
+            End-to-end web developer, vibe coder, graphic designer, and operational leader with 7+ years spanning
+            fintech quality assurance, customer support supervision, ICT instruction, and building complete live
+            websites and web applications from concept to deployment.
+          </p>
+        </div>
+
+        <div class="cv-section">
+          <h3 class="cv-section-title">Professional Experience</h3>
+
+          <div class="exp-item">
+            <div class="exp-head">
+              <h4>Founder &amp; Creative Lead</h4>
+              <span class="exp-date">JAN 2026 — PRESENT</span>
+            </div>
+            <div class="exp-company">IMAK Story (Clothing Brand)</div>
+            <p>Building and directing the IMAK Story clothing brand — apparel graphics, brand identity, content
+              strategy, and digital marketing alongside freelance web development.</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-head">
+              <h4>Team Lead</h4>
+              <span class="exp-date">MAY 2026 — JUL 2026</span>
+            </div>
+            <div class="exp-company">Sarvasys</div>
+            <p>Led the team toward customer success, built and managed LMS &amp; HRM platforms, and oversaw technical
+              operations while handling the call center team.</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-head">
+              <h4>Computer Teacher</h4>
+              <span class="exp-date">JAN 2024 — JAN 2026</span>
+            </div>
+            <div class="exp-company">Kirti Secondary Boarding School</div>
+            <p>Mentored 200+ secondary-level students in computer science, digital literacy, modern ICT curriculum, and
+              creative tools.</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-head">
+              <h4>Call Center Supervisor</h4>
+              <span class="exp-date">AUG 2023 — OCT 2023</span>
+            </div>
+            <div class="exp-company">N-Cash Digital Wallet</div>
+            <p>Supervised customer support operations and team performance for the digital payment platform.</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-head">
+              <h4>Call Center Supervisor</h4>
+              <span class="exp-date">JAN 2023 — AUG 2023</span>
+            </div>
+            <div class="exp-company">VoxCrow</div>
+            <p>Led customer experience teams and optimized multi-channel communication workflows.</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-head">
+              <h4>Performance Assurance Officer</h4>
+              <span class="exp-date">OCT 2021 — JUN 2022</span>
+            </div>
+            <div class="exp-company">Fonepay</div>
+            <p>Focused on quality assurance and service excellence for Nepal's largest payment network.</p>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-head">
+              <h4>Customer Support Executive</h4>
+              <span class="exp-date">JAN 2019 — SEP 2021</span>
+            </div>
+            <div class="exp-company">Kantipur Jobs</div>
+            <p>Managed diverse recruitment and customer support operations as the foundation of my professional career.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
 </body>
+
 </html>
